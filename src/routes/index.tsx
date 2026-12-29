@@ -37,14 +37,14 @@ const solutions = [
 const plans = [
   {
     name: "Free",
-    price: "$0",
+    price: "₹0",
     features: ["5 meetings/month", "AI extraction", "Basic dashboard"],
     cta: "Start Free",
     featured: false,
   },
   {
     name: "Pro",
-    price: "$19",
+    price: "₹499",
     features: ["Unlimited meetings", "Slack integration", "Team performance"],
     cta: "Start Trial",
     featured: true,
