@@ -90,6 +90,9 @@ function Index() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
           <span className="font-display text-lg font-bold">MeetingOS</span>
           <nav className="flex items-center gap-5 text-sm text-muted-foreground">
+            <Link to="/how-it-works" className="hover:text-foreground">
+              How It Works
+            </Link>
             <a href="#pricing" className="hover:text-foreground">
               Pricing
             </a>
