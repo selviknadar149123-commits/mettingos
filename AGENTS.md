@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The app is a static demo: page data is hardcoded in the route files, with no backend, sign-in or API calls. Why: the brief asks for a two-page demo only.
+- The theme is dark-only; tokens live in `:root` in `src/styles.css` (no `.dark` block). Why: the design is dark blue throughout.
